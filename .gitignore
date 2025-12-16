@@ -1,0 +1,26 @@
+# Byte-code files
+*.pyc
+__pycache__/
+
+# Environments
+.env
+venv/
+env/
+
+# Build artifacts
+dist/
+build/
+*.egg-info/
+.coverage
+
+# IDE specific files and directories
+.idea/  # Pycharm
+.vscode/ # VS Code (optional, useful for shared settings)
+
+# OS generated files
+.DS_Store
+.Trash-0
+
+# Logs and databases
+*.log
+*.sqlite3
